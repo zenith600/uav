@@ -1,0 +1,22 @@
+# Arduino / PlatformIO build output
+build/
+.pio/
+.pioenvs/
+.piolibdeps/
+*.elf
+*.bin
+*.hex
+*.map
+
+# Captured flight logs (regenerated on device; sample kept in docs/)
+flight_log*.csv
+
+# Stray / unrelated tooling that ended up in this folder
+temp.ps1
+
+# Editor / OS cruft / agent tooling
+.claude/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
